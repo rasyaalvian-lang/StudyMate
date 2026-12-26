@@ -305,4 +305,14 @@ authClient.auth.getSession().then(({ data, error }) => {
     } else {
         updateAccountUI(null);
     }
+   {
+    "parsed": [
+      {
+        "hint": null,
+        "detail": null,
+        "query": null
+      }
+    ]
+  }
+]
 });
