@@ -314,5 +314,4 @@ authClient.auth.getSession().then(({ data, error }) => {
       }
     ]
   }
-]
 });
